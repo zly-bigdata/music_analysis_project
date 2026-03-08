@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>音乐数据可视化</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body class="dashboard-body">
+  <div id="loader" class="loader hidden"><div class="spinner"></div></div>
+  <header class="header">
+    <div class="brand">音乐洞察</div>
+    <div class="user-area">
+      <span id="nickname" class="nickname"></span>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="sidebar">
+      <ul id="nav-list">
+        <li data-key="album">专辑类型分析</li>
+        <li data-key="track">歌曲排行分析</li>
+        <li data-key="artist">艺人表现</li>
+        <li data-key="ed">EdSheeran歌曲分析</li>
+        <li data-key="dv">舞蹈性和愉悦度分析</li>
+        <li data-key="rel">关系分析</li>
+        <li data-key="predict">观看量实际及预测对比</li>
+        <li data-key="logout">登出</li>
+      </ul>
+    </nav>
+    <main class="content" id="content"></main>
+  </div>
+  <script src="/static/js/echarts.min.js"></script>
+  <script src="/static/js/axios.min.js"></script>
+  <script src="/static/js/jquery-3.6.0.min.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+<html>
